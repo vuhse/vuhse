@@ -1,5 +1,8 @@
 ![Muso 12 the coder](./banner2.jpeg)
-<h1 align="center">Hi, I'm Vuhse(Muso) 12 y.o. 👋</h1>
+
+<p align="center">
+  <b>About</b>
+</p>
 
 <p align="center">
   <b>Python backend developer</b> (APIs, databases) | Exploring <b>cybersecurity</b> 🔐
