@@ -1,3 +1,4 @@
+![Muso 12 the coder](./banner.jpeg)
 <h1 align="center">Hi, I'm Toxssy 12 y.o. 👋</h1>
 
 <p align="center">
