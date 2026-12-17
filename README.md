@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <b>Python backend developer</b> (APIs, databases) | Exploring <b>cybersecurity</b> 🔐
+  <b>Python backend developer</b> (APIs, databases)
 </p>
 
 <p align="center">
-  I build backend services and REST APIs, and I'm currently learning cybersecurity.
+  I build backend services and REST APIs.
 </p>
 
 ---
