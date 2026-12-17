@@ -45,6 +45,7 @@
 
 <p align="center">
   <a href="https://t.me/toxssy"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/toxssy_channel"><img src="https://img.shields.io/badge/TG_Channel-2CA5E0?logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
   <a href="mailto:tw1nzzcorporation@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://codeforces.com/profile/moyttac708"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces" /></a>
   <a href="https://steamcommunity.com/profiles/76561199805426672/"><img src="https://img.shields.io/badge/Steam-000000?logo=steam&logoColor=white" alt="Steam" /></a>
