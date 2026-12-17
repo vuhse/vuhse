@@ -1,4 +1,4 @@
-![Muso 12 the coder](./banner.jpeg)
+![Muso 12 the coder](./banner2.jpeg)
 <h1 align="center">Hi, I'm Vuhse(Muso) 12 y.o. 👋</h1>
 
 <p align="center">
