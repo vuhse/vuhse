@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Toxssy 👋</h1>
+<h1 align="center">Hi, I'm Toxssy 12 y.o. 👋</h1>
 
 <p align="center">
   <b>Python backend developer</b> (APIs, databases) | Exploring <b>cybersecurity</b> 🔐
