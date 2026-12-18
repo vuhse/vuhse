@@ -1,56 +1,31 @@
 ![Muso 12 the coder](./banner2.jpeg)
 
-<p align="center">
-  <b>About</b>
+### about
+
+Python backend developer focused on APIs, databases, open-source software, and Linux. Building backend services and exploring cybersecurity, FastAPI, and Arduino/embedded systems.
+
+`tw1nzzcorporation@gmail.com` · [t.me/toxssy](https://t.me/toxssy) · [github.com/vuhse](https://github.com/vuhse)
+
+### core skills
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,arduino,bash,django,fastapi,postgres,sqlite,redis,nginx,docker,linux,git&perline=13" alt="Core skills" />
 </p>
 
-<p align="center">
-  <b>Python backend developer</b> (APIs, databases)
-</p>
+* **languages:** python · c++ · arduino · bash
+* **backend & api:** django · django rest framework · fastapi · rest apis
+* **databases & cache:** postgresql · sqlite · redis
+* **infra & ops:** nginx · docker · linux · git
+* **learning:** cybersecurity · fastapi · arduino & embedded
 
-<p align="center">
-  I build backend services and REST APIs.
-</p>
+### featured project
 
----
+* **[Booking-DRF](https://github.com/vuhse/Booking-DRF)** — universal booking service built with Django REST Framework and JWT authentication.
 
-<h2 align="center">🛠 Tech Stack</h2>
+### contribution graph
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,bash,django,fastapi,postgres,sqlite,docker,linux,git&perline=10" alt="Tech stack" />
-</p>
+[![Muso 12's Contribution Graph](./activity-graph.svg)](https://github.com/vuhse)
 
-<p align="center">
-  Python · C++ · Bash · Django · Django REST Framework · FastAPI · PostgreSQL · SQLite · Docker · Linux · Git
-</p>
+### links
 
----
-
-<h2 align="center">🎓 Currently Learning</h2>
-
-<p align="center">
-  🔐 Cybersecurity<br>
-  ⚡ FastAPI
-</p>
-
----
-
-<h2 align="center">📌 Featured Project</h2>
-
-<p align="center">
-  <b><a href="https://github.com/vuhse/Booking-DRF">Booking-DRF</a></b><br>
-  A universal booking service built with Django REST Framework and JWT authentication.
-</p>
-
----
-
-<h2 align="center">📫 Contacts</h2>
-
-<p align="center">
-  <a href="https://t.me/toxssy"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://t.me/toxssy_channel"><img src="https://img.shields.io/badge/TG_Channel-2CA5E0?logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
-  <a href="mailto:tw1nzzcorporation@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://codeforces.com/profile/moyttac708"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://steamcommunity.com/profiles/76561199805426672/"><img src="https://img.shields.io/badge/Steam-000000?logo=steam&logoColor=white" alt="Steam" /></a>
-  <a href="https://github.com/vuhse"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+[Telegram](https://t.me/toxssy) · [Channel](https://t.me/toxssy_channel) · [Email](mailto:tw1nzzcorporation@gmail.com) · [Codeforces](https://codeforces.com/profile/moyttac708) · [Steam](https://steamcommunity.com/profiles/76561199805426672/) · [GitHub](https://github.com/vuhse)
