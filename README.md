@@ -24,7 +24,7 @@ Python backend developer focused on APIs, databases, open-source software, and L
 
 ### contribution graph
 
-[![Muso 12's Contribution Graph](./activity-graph.svg)](https://github.com/vuhse)
+[![Muso 12's Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vuhse&theme=github_dark)](https://github.com/vuhse)
 
 ### links
 
