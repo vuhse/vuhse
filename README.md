@@ -4,8 +4,6 @@
 
 Python backend developer focused on APIs, databases, open-source software, and Linux. Building backend services and exploring cybersecurity, FastAPI, and Arduino/embedded systems.
 
-`tw1nzzcorporation@gmail.com` · [t.me/toxssy](https://t.me/toxssy) · [github.com/vuhse](https://github.com/vuhse)
-
 ### core skills
 
 <p>
